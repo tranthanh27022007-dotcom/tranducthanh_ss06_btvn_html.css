@@ -1,0 +1,54 @@
+.body{
+    background-color:#f0f9ff ;
+    text-align: center;
+}
+.header{
+    background-color: #ccfbf1;
+    color: #0f766e;
+    text-align: center;
+    font-size: large;
+}
+.header-1{
+text-align: center;
+background-color: #e0f2fe;
+}
+.header-1 a {
+    text-decoration: none;
+    color: #0369a1;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.header-1 a:hover {
+    background-color: rgb(21, 107, 177);
+    color: white;
+}
+.form{
+    background-color: #f8fafc;
+}
+.label{
+    font-size: 20px;
+    color: #134e4a;
+}
+.input{
+    font-size: 20px;
+}
+.input:focus{
+    background-color: #e0f2fe;
+}
+.submit{
+    font-size: x-large;
+    background-color: #0f766e;
+    color: white;
+    border-color: black;
+}
+.submit:hover{
+    background-color: #134e4a;
+}
+.footer{
+    background-color: #0f756d;
+    color: white;
+    text-align: center;
+    font-size: 18px;
+    line-height: 25px;
+
+}

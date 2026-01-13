@@ -1,0 +1,36 @@
+.header-1{
+    font-family: cursive;
+    text-align: center;
+    background-color: #fde68a;
+    color: #78350f;
+    
+}
+.header-2{
+    font-family: cursive;
+    text-align: center;
+    background-color:#fed7aa;
+    color: #78350f;
+    font-weight: 700;
+    font-size: 17px;
+    text-decoration: none;
+}
+.img{
+    text-align: center;
+}
+.header-3{
+    font-family: cursive;
+    color:#78350f ;
+    background-color: white;
+}
+.li-1{
+    color: black;
+}
+.footer{
+    font-family:cursive ;
+    color: #fff7ed;
+    background-color: #78350f;
+    text-align: center;
+}
+.body{
+    background-color: #fff7ed;
+}
